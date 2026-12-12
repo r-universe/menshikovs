@@ -5,7 +5,7 @@
 [submodule "factorizednoise"]
 	path = factorizednoise
 	url = https://github.com/menshikovs/factorizednoise-r
-	branch = *release
+	branch = v0.1.0
 [submodule "termr"]
 	path = termr
 	url = https://github.com/menshikovs/termr
